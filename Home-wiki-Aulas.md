@@ -33,17 +33,20 @@ Referencias  de consultas ,pratica letiras  sobre   diversos wiki coursos  passa
              [Note book  sobre  topicos](https://www.diigo.com/user/pannirbr)
 
          3. **Pocket  pannirbr**
+                 
 
      6 Trabalho  em grupo  e  comunidade  de rede social 
 
 
 
 
+Trabalho para  futuros  ferramentas  App pra seu tran ind  e  trab para empresa
+    ** https://docs.google.com/document/d/1BuqY4wjwxpgKYrL4eRUoU8dC4JAi9UGuWmuYbkVKips/pub** 
 
-     Trabalho recentos  
+Trabalho recentos  de  referencias 
 
             
-Resultados da pesquisa
+**Resultados da pesquisa**
 Latest stories written by Pannirselvam – Medium
 https://medium.com/@pannirbr/latest
 Biogas Clean Technology Advances · Pocket: Log In When you find something you want to view later, put it in Pocket.getpocket.com. 1. 1 response.
